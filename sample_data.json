@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Gestion RH",
+    "data_type": "sensitive",
+    "data_volume": "high",
+    "data_subjects": "employees",
+    "third_party": true
+  },
+  {
+    "name": "Newsletter Clients",
+    "data_type": "basic",
+    "data_volume": "low",
+    "data_subjects": "clients",
+    "third_party": false
+  }
+]
